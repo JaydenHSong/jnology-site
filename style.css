@@ -2167,3 +2167,28 @@ html[lang=ko] .footer-guides {
   font-size:15px;
   font-weight:600;
 }
+/* After launch: the App Store badge leads; the TestFlight beta stays as a small secondary link. */
+html[data-beta=on][data-store=live] .beta-signup {
+  display:block;
+}
+html[data-beta=on][data-store=live] .beta-cta {
+  display:inline;
+  min-height:0;
+  padding:0;
+  border-radius:0;
+  background:none;
+  color:var(--muted);
+  font-size:13px;
+  font-weight:400;
+  text-decoration:underline;
+  text-decoration-style:dotted;
+  text-underline-offset:3px;
+}
+html[data-beta=on][data-store=live] a.beta-cta:hover {
+  color:var(--text);
+  filter:none;
+  transform:none;
+}
+html[data-beta=on][data-store=live] .final-cta .beta-cta {
+  margin:0;
+}
