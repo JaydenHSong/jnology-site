@@ -15,6 +15,14 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Can I save my Video Station watch positions before updating DSM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Update Ownstream to 1.1.0 and use Save Watch Positions while Video Station still runs. Restore on the same device with the same NAS account."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Do I need a TMDB key to watch videos?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -47,6 +55,7 @@
 <article class="document wrap">
 <p class="eyebrow"><span lang="en" data-i18n>GUIDES</span><span lang="ko" data-i18n>가이드</span></p>
 <h1><span lang="en" data-i18n>Video Station and DS video alternative for DSM 7.2.2+</span><span lang="ko" data-i18n>DSM 7.2.2 이후 Video Station·DS video 대안</span></h1>
+<p class="notice"><span lang="en" data-i18n><strong>Still using Video Station?</strong> Save your watch positions <a href="../support.html#before-dsm-update">before you update DSM</a>. Once the update removes Video Station, Ownstream cannot fetch those positions from it.</span><span lang="ko" data-i18n><strong>아직 Video Station을 사용하나요?</strong> <a href="../support.html#before-dsm-update-ko">DSM을 업데이트하기 전에</a> 시청 위치를 보관하세요. 업데이트로 Video Station이 제거되면 Ownstream이 이전 위치를 가져올 수 없습니다.</span></p>
 <p><span lang="en" data-i18n>Video Station can't be installed on DSM 7.2.2 and later. Synology's DS video app needs Video Station, so it can't show your videos there either. Ownstream is a free alternative for watching your Synology NAS videos on iPhone, iPad and Apple TV: it automatically uses File Mode when Video Station is absent.</span><span lang="ko" data-i18n>DSM 7.2.2 이후에는 Video Station을 설치할 수 없습니다. Synology의 DS video 앱도 Video Station이 있어야 하므로 영상을 볼 수 없습니다. Ownstream은 Video Station이 없으면 자동으로 파일 모드를 사용해 iPhone·iPad·Apple TV에서 Synology NAS 영상을 무료로 재생합니다.</span></p>
 <p class="beta-note guide-jump"><a href="#beta-install"><span lang="en" data-i18n>Try the free public beta: installation steps ↓</span><span lang="ko" data-i18n>무료 공개 베타 시작하기: 설치 방법 ↓</span></a></p>
 <h2><span lang="en" data-i18n>How folders become libraries</span><span lang="ko" data-i18n>NAS 폴더가 라이브러리로</span></h2>
@@ -74,6 +83,10 @@
 <li><span lang="en" data-i18n>Open the library, choose a video and press play. TV shows use the folder structure <code>TV folder/Show name/(Season folder)/Episode files</code>.</span><span lang="ko" data-i18n>라이브러리에서 영상을 골라 재생하세요. TV 프로그램은 <code>TV 폴더/작품명/(시즌 폴더)/에피소드 파일</code> 구조로 읽습니다.</span></li>
 </ol>
 <h2><span lang="en" data-i18n>Frequently asked questions</span><span lang="ko" data-i18n>자주 묻는 질문</span></h2>
+<details id="save-watch-positions">
+<summary><span lang="en" data-i18n>Can I save my Video Station watch positions before updating DSM?</span><span lang="ko" data-i18n>DSM을 업데이트하기 전에 Video Station 시청 위치를 보관할 수 있나요?</span></summary>
+<p><span lang="en" data-i18n>Yes. Update Ownstream to 1.1.0 and use Save Watch Positions while Video Station still runs. Restore on the same device with the same NAS account.</span><span lang="ko" data-i18n>네. Ownstream을 1.1.0으로 업데이트하고 Video Station이 실행되는 동안 ‘시청 위치 보관’을 사용하세요. 같은 기기에서 같은 NAS 계정으로 복원하세요.</span></p>
+</details>
 <details>
 <summary><span lang="en" data-i18n>Do I need a TMDB key to watch videos?</span><span lang="ko" data-i18n>영상을 보려면 TMDB 키가 필요한가요?</span></summary>
 <p><span lang="en" data-i18n>No. A personal TMDB key is optional; in File Mode it is needed to fetch posters and plots.</span><span lang="ko" data-i18n>아니요. 개인용 TMDB 키는 선택 사항이며, 파일 모드에서 포스터와 줄거리를 가져올 때 필요합니다.</span></p>

@@ -6,6 +6,20 @@
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Help — Ownstream"><meta name="twitter:description" content="Guides and troubleshooting for watching your Synology NAS videos with Ownstream."><meta name="twitter:image" content="https://ownstream.app/assets/og.jpg"><meta name="twitter:image:alt" content="Ownstream on iPhone, iPad and Apple TV">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link rel="stylesheet" href="style.css"><script src="lang.js"></script></head><body class="document-page support-page"><a class="skip-link" href="#main"><span lang="en" data-i18n>Skip to content</span><span lang="ko" data-i18n>본문으로 건너뛰기</span></a><header class="site-header"><div class="header-inner"><a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="34" height="34">Ownstream</a><nav aria-label="Main / 주요 메뉴"><a class="features-link" href="./#features"><span lang="en" data-i18n>Features</span><span lang="ko" data-i18n>주요 기능</span></a><a href="support.html" aria-current="page"><span lang="en" data-i18n>Support</span><span lang="ko" data-i18n>지원</span></a><a href="privacy.html" ><span lang="en" data-i18n>Privacy</span><span lang="ko" data-i18n>개인정보</span></a></nav><div class="lang-switch" role="group" aria-label="Language / 언어"><a href="?lang=en" lang="en" data-lang="en">EN</a><a href="?lang=ko" lang="ko" data-lang="ko">한국어</a></div></div></header><main id="main" class="document wrap"><p class="eyebrow"><span lang="en" data-i18n>HERE TO HELP</span><span lang="ko" data-i18n>도움이 필요할 때</span></p><!-- Original bilingual article content preserved. Keep privacy copy in sync with App/Store/AppInfoContent.swift. --><article lang="en" data-i18n>
 <h1>Help</h1>
+<section aria-labelledby="before-dsm-update">
+<h2 id="before-dsm-update">Before you update DSM</h2>
+<p class="notice"><strong>Save your watch positions while Video Station still runs.</strong> The update to DSM 7.2.2 or later permanently removes Video Station. Once it is gone, Ownstream cannot read your old positions from it.</p>
+<ol>
+<li>Update Ownstream to 1.1.0 and sign in to the NAS that still has Video Station.</li>
+<li>On iPhone or iPad, open <strong>Settings › More › Save Watch Positions</strong>. More is a section in Settings. On Apple TV, open <strong>Settings › Libraries › Save Watch Positions</strong>.</li>
+<li>Choose the libraries to include. To include locked libraries, enter the guardian passcode. Save and wait for “Saved on this device.”</li>
+</ol>
+<p>The saved copy stays on this device only. We recommend saving on iPhone or iPad because Apple TV can clear the copy automatically. Restore on the same device with the same NAS account. Keep Ownstream installed until you finish restoring.</p>
+<h3>After the update</h3>
+<p>Ownstream switches to File Mode and offers <strong>Video Station Migration</strong>. Check library locks, connect your video folders, choose <strong>Restore Watch Positions</strong>, then play your first video. Ownstream restores positions for videos it can match. You can enter other positions by hand. Ownstream does not move, rename or delete video files during migration.</p>
+<h3>Already updated without saving?</h3>
+<p>Ownstream can no longer fetch old positions from Video Station. You can still connect folders and enter positions by hand. On iPhone or iPad, Ownstream may also recover positions from videos you downloaded to that device.</p>
+</section>
 <p class="notice">Most questions are answered on this page and in the in-app Help (Settings › Help). Still stuck, or found a bug? Email <a href="mailto:ownstreamapp@gmail.com">ownstreamapp@gmail.com</a>. Ownstream is a free app made by one developer, so replies may take a few days.</p>
 <p class="notice">On iPhone or iPad, the fastest way to report a bug is Settings › Report a Problem (also on the sign-in screen). Turn on Keep Troubleshooting Log, reproduce the problem, then tap Send Log. You review the mail draft before sending. The log never includes passwords, tokens, your NAS address or account name, but it can include video titles, file names and folder paths.</p>
 
@@ -124,6 +138,20 @@
 <p>Ownstream is also available on Apple TV. Get it once and use it on iPhone, iPad and Apple TV with the same Apple Account.</p>
 </article><article lang="ko" data-i18n>
 <h1>도움말</h1>
+<section aria-labelledby="before-dsm-update-ko">
+<h2 id="before-dsm-update-ko">DSM을 업데이트하기 전에</h2>
+<p class="notice"><strong>Video Station이 실행되는 동안 시청 위치를 보관하세요.</strong> DSM 7.2.2 이상으로 업데이트하면 Video Station이 영구적으로 제거됩니다. 제거된 뒤에는 Ownstream이 Video Station에서 이전 시청 위치를 읽을 수 없습니다.</p>
+<ol>
+<li>Ownstream을 1.1.0으로 업데이트하고 Video Station이 아직 실행 중인 NAS에 로그인하세요.</li>
+<li>iPhone·iPad에서는 <strong>설정 › 더 보기 › 시청 위치 보관</strong>을 여세요. ‘더 보기’는 설정 화면의 섹션입니다. Apple TV에서는 <strong>설정 › 라이브러리 › 시청 위치 보관</strong>을 여세요.</li>
+<li>보관할 라이브러리를 고르세요. 잠긴 라이브러리를 포함하려면 보호자 비밀번호를 입력하세요. 저장한 뒤 “이 기기에 보관했습니다.”가 표시될 때까지 기다리세요.</li>
+</ol>
+<p>보관본은 저장한 기기에만 남습니다. Apple TV에서는 보관본이 자동으로 지워질 수 있으므로 iPhone이나 iPad에서 보관하는 것을 권장합니다. 같은 기기에서 같은 NAS 계정으로 복원하세요. 복원이 끝날 때까지 Ownstream을 삭제하지 마세요.</p>
+<h3>업데이트한 뒤</h3>
+<p>Ownstream이 파일 모드로 전환하고 <strong>Video Station 전환 안내</strong>를 표시합니다. 라이브러리 잠금을 확인하고 영상 폴더를 연결하세요. <strong>시청 위치 복원</strong>을 선택한 뒤 첫 영상을 재생하세요. 일치하는 영상의 시청 위치는 Ownstream이 복원합니다. 나머지 위치는 직접 입력할 수 있습니다. 전환 중 Ownstream은 영상 파일을 옮기거나 이름을 바꾸거나 삭제하지 않습니다.</p>
+<h3>보관하지 않고 이미 업데이트했나요?</h3>
+<p>Ownstream은 이제 Video Station에서 이전 시청 위치를 가져올 수 없습니다. 폴더를 연결하고 시청 위치를 직접 입력할 수 있습니다. iPhone·iPad에서는 해당 기기에 다운로드한 영상의 시청 위치를 복원할 수도 있습니다.</p>
+</section>
 <p class="notice">대부분의 궁금한 점은 이 페이지와 앱 안 도움말(설정 › 도움말)에 있습니다. 그래도 해결되지 않거나 버그를 찾으셨다면 <a href="mailto:ownstreamapp@gmail.com">ownstreamapp@gmail.com</a>으로 메일 주세요. 개발자 한 명이 만드는 무료 앱이라 답장이 며칠 걸릴 수 있습니다.</p>
 <p class="notice">iPhone·iPad에서는 설정 › 문제 보내기(로그인 화면에도 있음)가 가장 빠릅니다. ‘문제 해결 기록 남기기’를 켜고 문제를 한 번 재현한 뒤 ‘기록 보내기’를 누르세요. 보내기 전에 메일 내용을 직접 확인할 수 있습니다. 기록에 비밀번호·토큰·NAS 주소·계정 이름은 들어가지 않지만, 영상 제목·파일 이름·폴더 경로는 들어갈 수 있습니다.</p>
 
